@@ -1,0 +1,5 @@
+scenario,runs,resqroute_mean_s,baseline_mean_s,saved_mean_s,saved_median_s,penalty_mean_s,saved_std_s,saved_pct_mean,reroute_rate_pct,win_rate_pct,dijkstra_ms,astar_ms,saved_excl_penalty_mean_s
+Normal traffic,40,129.85,185.3,55.44,0.0,30.0,98.91,14.02,0.0,35.0,0.05,0.04,25.44
+Peak traffic,40,215.55,339.75,124.2,9.05,21.0,172.37,19.73,50.0,55.0,0.04,0.04,103.2
+Road closure,40,139.35,211.78,72.43,7.8,57.0,82.87,21.18,52.5,52.5,0.05,0.04,15.43
+Hospital full,40,223.28,410.66,187.39,182.1,120.0,52.03,45.72,0.0,100.0,0.18,0.13,67.39
